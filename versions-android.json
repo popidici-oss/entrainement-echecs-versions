@@ -1,8 +1,8 @@
 {
- "version": "2026.11.29-4",
- "code": 23,
- "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.11.29-4/entrainement-echecs.apk",
- "taille": 93382746,
- "sha256": "49bbbc0b6b1f9320f9a129241f18d9f439a2f3347d46c95570df314cea586e95",
- "notes": "Paliers : des fautes sur les coups nouveaux d'un palier ne font plus redescendre ; seules les fautes sur des coups déjà sus font redescendre d'un palier."
+ "version": "2026.11.30-1",
+ "code": 24,
+ "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.11.30-1/entrainement-echecs.apk",
+ "taille": 96315826,
+ "sha256": "7dd9cd68c2a4675c8cf18c9eb09b20f305fc4dd7f63598aa3d270282504e1df9",
+ "notes": "La fin des listes (Mes parties, Réglages…) n'est plus cachée sous la barre de navigation du téléphone. Signaler un problème envoie directement le rapport. Sauvegarder et restaurer ses données. Réorganiser un répertoire selon ses parties. Page « À propos »."
 }
