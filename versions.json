@@ -1,10 +1,10 @@
 {
- "version": "2026.11.28-1",
- "notes": "Interface modernisée : barres de défilement plates, panneau de gauche plus lisible sur grand écran, indications dans les zones vides, date du bandeau lisible, tableau de bord de Progrès sur deux rangées. Mode d'emploi : « Ajouter un fichier de contenu » expliqué en détail.",
- "page": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/tag/2026.11.28-1",
- "windows": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.11.28-1/Installer-EntrainementEchecs.exe",
- "mac_apple": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.11.28-1/EntrainementEchecs-Mac-AppleSilicon-2026.11.28-1.zip",
- "mac_intel": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.11.28-1/EntrainementEchecs-Mac-Intel-2026.11.28-1.zip",
- "windows_taille": 144071640,
- "windows_sha256": "3f5891f0ddda4ab8a95f35bb95c25e6857ab8879fef664f39c853c536339e51b"
+ "version": "2026.11.29-1",
+ "notes": "Remise à zéro des statistiques : nouveau bouton « Tout réinitialiser ». Les fenêtres avec ascenseur ne glissent plus de côté quand on fait défiler.",
+ "page": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/tag/2026.11.29-1",
+ "windows": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.11.29-1/Installer-EntrainementEchecs.exe",
+ "mac_apple": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.11.29-1/EntrainementEchecs-Mac-AppleSilicon-2026.11.29-1.zip",
+ "mac_intel": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.11.29-1/EntrainementEchecs-Mac-Intel-2026.11.29-1.zip",
+ "windows_taille": 144075128,
+ "windows_sha256": "d63f614de7900f59b69fa6e6fa98f8b7ad92726ef16d0694e33ec4e286662b04"
 }
