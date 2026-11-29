@@ -1,8 +1,8 @@
 {
- "version": "2026.11.29-3",
- "code": 22,
- "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.11.29-3/entrainement-echecs.apk",
+ "version": "2026.11.29-4",
+ "code": 23,
+ "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.11.29-4/entrainement-echecs.apk",
  "taille": 93382746,
- "sha256": "a419749091e3b5b22abed3a51651c303ac03520a0fbb7ed94c1edfa72fcea7c5",
- "notes": "Après une erreur à l'entraînement, « Pourquoi » explique le bon coup. Thème clair (Réglages › Textes et sons). Les leçons vues reviennent à réviser. Mode enfant : Plume le hibou présente chaque pièce, course de pions à deux."
+ "sha256": "49bbbc0b6b1f9320f9a129241f18d9f439a2f3347d46c95570df314cea586e95",
+ "notes": "Paliers : des fautes sur les coups nouveaux d'un palier ne font plus redescendre ; seules les fautes sur des coups déjà sus font redescendre d'un palier."
 }
