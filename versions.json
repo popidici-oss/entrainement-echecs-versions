@@ -1,10 +1,10 @@
 {
- "version": "2026.11.29-1",
- "notes": "Remise à zéro des statistiques : nouveau bouton « Tout réinitialiser ». Les fenêtres avec ascenseur ne glissent plus de côté quand on fait défiler.",
- "page": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/tag/2026.11.29-1",
- "windows": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.11.29-1/Installer-EntrainementEchecs.exe",
- "mac_apple": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.11.29-1/EntrainementEchecs-Mac-AppleSilicon-2026.11.29-1.zip",
- "mac_intel": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.11.29-1/EntrainementEchecs-Mac-Intel-2026.11.29-1.zip",
- "windows_taille": 144075128,
- "windows_sha256": "d63f614de7900f59b69fa6e6fa98f8b7ad92726ef16d0694e33ec4e286662b04"
+ "version": "2026.11.29-2",
+ "notes": "Entraînement aux ouvertures : des fautes sur les coups nouveaux d'un palier ne font plus redescendre ; seules les fautes sur des coups déjà sus font redescendre d'un palier.",
+ "page": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/tag/2026.11.29-2",
+ "windows": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.11.29-2/Installer-EntrainementEchecs.exe",
+ "mac_apple": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.11.29-2/EntrainementEchecs-Mac-AppleSilicon-2026.11.29-2.zip",
+ "mac_intel": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.11.29-2/EntrainementEchecs-Mac-Intel-2026.11.29-2.zip",
+ "windows_taille": 144068063,
+ "windows_sha256": "da13de07a98e42dc2e086a40df7b956824dfd6b021d90bf9c41dbeb3267255c2"
 }
