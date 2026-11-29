@@ -1,8 +1,8 @@
 {
- "version": "2026.11.30-1",
- "code": 24,
- "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.11.30-1/entrainement-echecs.apk",
- "taille": 96315826,
- "sha256": "7dd9cd68c2a4675c8cf18c9eb09b20f305fc4dd7f63598aa3d270282504e1df9",
- "notes": "La fin des listes (Mes parties, Réglages…) n'est plus cachée sous la barre de navigation du téléphone. Signaler un problème envoie directement le rapport. Sauvegarder et restaurer ses données. Réorganiser un répertoire selon ses parties. Page « À propos »."
+ "version": "2026.11.30-2",
+ "code": 25,
+ "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.11.30-2/entrainement-echecs.apk",
+ "taille": 96397802,
+ "sha256": "73b9d39ea82b54154286a3823f9b94b2748dc255ed8648bd88ff7f055def1667",
+ "notes": "Mes parties : « Construire un répertoire depuis mes parties » (vos coups les plus joués et les réponses fréquentes de vos adversaires)."
 }
