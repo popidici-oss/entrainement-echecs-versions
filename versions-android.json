@@ -1,8 +1,8 @@
 {
- "version": "2026.11.29-1",
- "code": 20,
- "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.11.29-1/entrainement-echecs.apk",
- "taille": 93216956,
- "sha256": "e1e016bd7b6124eff00dca2a3b3d96605dfe937862d180879eb77748e616bc01",
- "notes": "Mode enfant : écran « Qui joue ? », 3 nouveaux mondes (Les cases, Course de pions, Contre les pions), 30 niveaux de plus, autocollants, médailles et diplômes. Réglages rangés en rubriques, remise à zéro des statistiques, éditeur de position, modification des PGN."
+ "version": "2026.11.29-2",
+ "code": 21,
+ "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.11.29-2/entrainement-echecs.apk",
+ "taille": 93266194,
+ "sha256": "27c609a4f07beb9b3928bf2ecbb621f98edce5b530bcbab6866d1a7c7ff47e4a",
+ "notes": "« Devine le coup » dans les parties célèbres, bouton « Commencer ma séance » sur l'accueil, case « Ne plus demander » bien visible sur « Qui joue ? », nouvelle voix du mode enfant, et 10 corrections (course de pions, modification des PGN, écran tourné, remise à zéro)."
 }
