@@ -1,8 +1,8 @@
 {
- "version": "2026.11.29-2",
- "code": 21,
- "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.11.29-2/entrainement-echecs.apk",
- "taille": 93266194,
- "sha256": "27c609a4f07beb9b3928bf2ecbb621f98edce5b530bcbab6866d1a7c7ff47e4a",
- "notes": "« Devine le coup » dans les parties célèbres, bouton « Commencer ma séance » sur l'accueil, case « Ne plus demander » bien visible sur « Qui joue ? », nouvelle voix du mode enfant, et 10 corrections (course de pions, modification des PGN, écran tourné, remise à zéro)."
+ "version": "2026.11.29-3",
+ "code": 22,
+ "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.11.29-3/entrainement-echecs.apk",
+ "taille": 93382746,
+ "sha256": "a419749091e3b5b22abed3a51651c303ac03520a0fbb7ed94c1edfa72fcea7c5",
+ "notes": "Après une erreur à l'entraînement, « Pourquoi » explique le bon coup. Thème clair (Réglages › Textes et sons). Les leçons vues reviennent à réviser. Mode enfant : Plume le hibou présente chaque pièce, course de pions à deux."
 }
