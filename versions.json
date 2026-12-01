@@ -1,10 +1,10 @@
 {
- "version": "2026.11.29-2",
- "notes": "Entraînement aux ouvertures : des fautes sur les coups nouveaux d'un palier ne font plus redescendre ; seules les fautes sur des coups déjà sus font redescendre d'un palier.",
- "page": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/tag/2026.11.29-2",
- "windows": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.11.29-2/Installer-EntrainementEchecs.exe",
- "mac_apple": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.11.29-2/EntrainementEchecs-Mac-AppleSilicon-2026.11.29-2.zip",
- "mac_intel": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.11.29-2/EntrainementEchecs-Mac-Intel-2026.11.29-2.zip",
- "windows_taille": 144068063,
- "windows_sha256": "da13de07a98e42dc2e086a40df7b956824dfd6b021d90bf9c41dbeb3267255c2"
+ "version": "2026.12.01-1",
+ "notes": "Entraînement : après la dernière erreur, une phrase « Pourquoi » explique le coup attendu. Windows : le son de partie nulle s'installe enfin. Petites corrections (signalement envoyé en arrière-plan, ouvertures masquées apportées par un fichier de contenu).",
+ "page": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/tag/2026.12.01-1",
+ "windows": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.12.01-1/Installer-EntrainementEchecs.exe",
+ "mac_apple": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.12.01-1/EntrainementEchecs-Mac-AppleSilicon-2026.12.01-1.zip",
+ "mac_intel": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.12.01-1/EntrainementEchecs-Mac-Intel-2026.12.01-1.zip",
+ "windows_taille": 145872053,
+ "windows_sha256": "3441b638d1466696e71615b41e74b9c6107ce06aa66c354de97cc0e2a253a1df"
 }
