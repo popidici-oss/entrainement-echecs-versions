@@ -1,8 +1,8 @@
 {
- "version": "2026.12.01-2",
- "code": 27,
- "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.12.01-2/entrainement-echecs.apk",
+ "version": "2026.12.01-3",
+ "code": 28,
+ "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.12.01-3/entrainement-echecs.apk",
  "taille": 96430922,
- "sha256": "7d43056bc1cb452b92dd3514430a410d5cdcfe9b8bd9863c3d740b43f053c48e",
- "notes": "Restauration d'une sauvegarde plus sûre (en cas d'échec, vos données d'avant reviennent). Répertoires : la barre montre le pourcentage maîtrisé. Leçons présentées en cartes, avec une barre par rubrique. Boutons de taille raisonnable sur tablette."
+ "sha256": "596d9ec11d061f26e4e5e5d6d9dde4a27652ce5999b818f61bd05f73bddbd134",
+ "notes": "Parties célèbres : portraits des joueurs plus grands sur tablette et ordinateur. Progrès : le détail des tuiles n'est plus coupé."
 }
