@@ -1,8 +1,8 @@
 {
- "version": "2026.12.01-1",
- "code": 26,
- "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.12.01-1/entrainement-echecs.apk",
- "taille": 96397798,
- "sha256": "7ea80bd563851b1ed5c62a8f5261c68d2cd4c0cd6c75f70a12a79563e4ba8416",
- "notes": "Mode enfant : voix plus naturelle (l'appli choisit la meilleure voix française du téléphone) ; choix de la voix dans Réglages › Mode enfant, chaque voix s'écoute d'un appui."
+ "version": "2026.12.01-2",
+ "code": 27,
+ "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.12.01-2/entrainement-echecs.apk",
+ "taille": 96430922,
+ "sha256": "7d43056bc1cb452b92dd3514430a410d5cdcfe9b8bd9863c3d740b43f053c48e",
+ "notes": "Restauration d'une sauvegarde plus sûre (en cas d'échec, vos données d'avant reviennent). Répertoires : la barre montre le pourcentage maîtrisé. Leçons présentées en cartes, avec une barre par rubrique. Boutons de taille raisonnable sur tablette."
 }
