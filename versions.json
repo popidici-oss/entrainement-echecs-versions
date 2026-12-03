@@ -6,5 +6,18 @@
  "mac_apple": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.12.01-1/EntrainementEchecs-Mac-AppleSilicon-2026.12.01-1.zip",
  "mac_intel": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/2026.12.01-1/EntrainementEchecs-Mac-Intel-2026.12.01-1.zip",
  "windows_taille": 145872053,
- "windows_sha256": "3441b638d1466696e71615b41e74b9c6107ce06aa66c354de97cc0e2a253a1df"
+ "windows_sha256": "3441b638d1466696e71615b41e74b9c6107ce06aa66c354de97cc0e2a253a1df",
+ "annonce": {
+  "id": "appli-echecs-2026-12-03",
+  "titre": "Nouvelle version : « Échecs »",
+  "texte": "Une nouvelle version du logiciel est prête : « Échecs », la même application que sur le téléphone, plus moderne et plus simple.\n\nPour l'essayer : « Ouvrir la page », puis téléchargez « Installer-Echecs.exe » (Windows) ou le zip Mac, et suivez les explications de la page. Au premier lancement, elle reprend une copie de vos répertoires et de vos progrès.\n\nCe logiciel-ci n'est PAS effacé : il reste installé à côté, avec vos données intactes. En cas de problème avec la nouvelle version, fermez « Échecs » et rouvrez simplement « S'entraîner aux échecs », comme avant (ce que vous aurez fait dans « Échecs » ne sera pas recopié ici).\n\nUn problème ? Signalez-le, depuis l'une ou l'autre version.",
+  "titre_ru": "Новая версия: «Échecs»",
+  "texte_ru": "Готова новая версия программы: «Échecs» — то же приложение, что и на телефоне, более современное и простое.\n\nЧтобы попробовать: «Открыть страницу», затем скачайте «Installer-Echecs.exe» (Windows) или zip-архив для Mac и следуйте указаниям на странице. При первом запуске она копирует ваши репертуары и ваш прогресс.\n\nЭта программа НЕ удаляется: она остаётся установленной рядом, ваши данные не затрагиваются. Если с новой версией возникнет проблема, закройте «Échecs» и просто откройте «S'entraîner aux échecs», как раньше (то, что вы сделаете в «Échecs», сюда не переносится).\n\nПроблема? Сообщите о ней из любой версии.",
+  "lien": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/tag/appli-pc-2026.12.03-1",
+  "systemes": [
+   "windows",
+   "mac_apple",
+   "mac_intel"
+  ]
+ }
 }
