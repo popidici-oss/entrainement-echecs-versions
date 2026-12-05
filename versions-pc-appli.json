@@ -1,10 +1,10 @@
 {
- "version": "2026.12.03-1",
- "code": 29,
- "windows": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.03-1/Installer-Echecs.exe",
- "windows_taille": 89922061,
- "windows_sha256": "b825343c4339d8537ec8417014fcde13aad041a87da7567b2c0301e5d247bba4",
- "mac": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.03-1/Echecs-Mac-AppleSilicon.zip",
- "mac_intel": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.03-1/Echecs-Mac-Intel.zip",
- "notes": "Première version de « Échecs » pour ordinateur : la même application que sur le téléphone, plus moderne et plus simple (Windows et Mac).\n\nINSTALLER\n• Windows : téléchargez « Installer-Echecs.exe » et lancez-le. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur « Informations complémentaires » puis « Exécuter quand même ».\n• Mac : téléchargez le zip (Apple Silicon pour les Mac récents M1/M2/M3/M4, Intel pour les plus anciens), décompressez-le, puis faites un clic droit sur l'application › « Ouvrir » (la première fois seulement).\n• Au premier lancement, « Échecs » reprend une COPIE de vos répertoires et de vos progrès de l'ancien logiciel.\n\nEN CAS DE PROBLÈME : REVENIR À L'ANCIENNE VERSION\nL'ancien logiciel « S'entraîner aux échecs » n'est PAS effacé : il reste installé à côté, avec toutes ses données intactes.\n1. Fermez « Échecs ».\n2. Rouvrez « S'entraîner aux échecs » (icône du bureau, menu Démarrer ou dossier Applications), comme avant.\nC'est tout. Attention : ce que vous avez fait dans « Échecs » n'est pas recopié dans l'ancien logiciel.\nSi l'ancien logiciel a été désinstallé : il se retélécharge sur cette page (versions « 2026.12.03-1 » et suivantes, fichier « Installer-EntrainementEchecs.exe »).\nPour enlever « Échecs » : Paramètres Windows › Applications › « Échecs » › Désinstaller (vos données restent dans Documents › Échecs).\n\nMerci de signaler tout problème : menu ⋮ › « Signaler un problème » (ou depuis l'ancien logiciel)."
+ "version": "2026.12.05-1",
+ "code": 32,
+ "windows": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.05-1/Installer-Echecs.exe",
+ "windows_taille": 89996167,
+ "windows_sha256": "bec791095f46aed0ccb8122f5a17d9567a23d7a0e69a7d522b1c0c40963af020",
+ "mac": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.05-1/Echecs-Mac-AppleSilicon.zip",
+ "mac_intel": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.05-1/Echecs-Mac-Intel.zip",
+ "notes": "Mode enfant : 6 nouveaux mondes (Pièce gratuite, Sauve ta pièce, La fourchette, Le clouage, Mats malins, Mes premières ouvertures avec l'Italienne, l'Espagnole et le Londres). Mes erreurs : les fautes de vos parties des 14 derniers jours passent en premier. Tactique : une faute de vos parties est signalée par un bandeau, et après un problème raté : Recommencer, Analyser ou Suivant. Finales : bouton Suivante. Ouvertures : réglage « Finir d'abord les lignes presque sues » et arbre de progression du répertoire. Lecture : les variantes citées dans les commentaires se touchent pour aller à la position. Les fins de variante et les bilans d'exercices s'affichent maintenant en bas de l'écran, sans assombrir ni cacher le commentaire."
 }
