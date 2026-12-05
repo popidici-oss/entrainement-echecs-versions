@@ -1,8 +1,8 @@
 {
- "version": "2026.12.04-2",
- "code": 31,
- "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.12.04-2/entrainement-echecs.apk",
- "taille": 97206111,
- "sha256": "106f96210a615f6a3660396a8a8eb60d9bf6270ca12de2197686214b7d382798",
- "notes": "Mode enfant : 6 nouveaux mondes (Pièce gratuite, Sauve ta pièce, La fourchette, Le clouage, Mats malins, Mes premières ouvertures avec l'Italienne, l'Espagnole et le Londres). Mes erreurs : les fautes de vos parties des 14 derniers jours passent en premier. Tactique : une faute de vos parties est signalée par un bandeau, et après un problème raté : Recommencer, Analyser ou Suivant. Finales : bouton Suivante. Ouvertures : réglage « Finir d'abord les lignes presque sues » et arbre de progression du répertoire. Lecture : les variantes citées dans les commentaires se touchent pour aller à la position."
+ "version": "2026.12.05-1",
+ "code": 32,
+ "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.12.05-1/entrainement-echecs.apk",
+ "taille": 97271647,
+ "sha256": "aaa6ec55a799098ea4cf9e3afebec7a5a4d6da342d4301b18892b5fdcc0da78e",
+ "notes": "Mode enfant : 6 nouveaux mondes (Pièce gratuite, Sauve ta pièce, La fourchette, Le clouage, Mats malins, Mes premières ouvertures avec l'Italienne, l'Espagnole et le Londres). Mes erreurs : les fautes de vos parties des 14 derniers jours passent en premier. Tactique : une faute de vos parties est signalée par un bandeau, et après un problème raté : Recommencer, Analyser ou Suivant. Finales : bouton Suivante. Ouvertures : réglage « Finir d'abord les lignes presque sues » et arbre de progression du répertoire. Lecture : les variantes citées dans les commentaires se touchent pour aller à la position. Les fins de variante et les bilans d'exercices s'affichent maintenant en bas de l'écran, sans assombrir ni cacher le commentaire."
 }
