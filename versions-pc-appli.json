@@ -1,10 +1,10 @@
 {
- "version": "2026.12.05-1",
- "code": 32,
- "windows": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.05-1/Installer-Echecs.exe",
- "windows_taille": 89996167,
- "windows_sha256": "bec791095f46aed0ccb8122f5a17d9567a23d7a0e69a7d522b1c0c40963af020",
- "mac": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.05-1/Echecs-Mac-AppleSilicon.zip",
- "mac_intel": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.05-1/Echecs-Mac-Intel.zip",
- "notes": "Mode enfant : 6 nouveaux mondes (Pièce gratuite, Sauve ta pièce, La fourchette, Le clouage, Mats malins, Mes premières ouvertures avec l'Italienne, l'Espagnole et le Londres). Mes erreurs : les fautes de vos parties des 14 derniers jours passent en premier. Tactique : une faute de vos parties est signalée par un bandeau, et après un problème raté : Recommencer, Analyser ou Suivant. Finales : bouton Suivante. Ouvertures : réglage « Finir d'abord les lignes presque sues » et arbre de progression du répertoire. Lecture : les variantes citées dans les commentaires se touchent pour aller à la position. Les fins de variante et les bilans d'exercices s'affichent maintenant en bas de l'écran, sans assombrir ni cacher le commentaire."
+ "version": "2026.12.06-1",
+ "code": 33,
+ "windows": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.06-1/Installer-Echecs.exe",
+ "windows_taille": 90000144,
+ "windows_sha256": "000276f7bb75c46bfe01f3d0455e151fae742d9867b52f34f5f0ab02e1dab176",
+ "mac": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.06-1/Echecs-Mac-AppleSilicon.zip",
+ "mac_intel": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.06-1/Echecs-Mac-Intel.zip",
+ "notes": "Nouveautés :\n- Finales : chaque exercice et chaque partie contre Stockfish proposent maintenant plusieurs situations (échiquier en miroir, couleurs inversées, pion sur une autre colonne, positions nouvelles). Bouton « Autre situation » à la fin d'une partie.\n- Leçon Lucena mieux expliquée (conditions, pourquoi Td1+, pourquoi la 4e rangée).\n- Ordinateur : une seule taille de texte, bouton « Menu » visible, rubriques de gauche plus lisibles."
 }
