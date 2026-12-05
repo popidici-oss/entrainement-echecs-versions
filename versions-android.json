@@ -1,8 +1,8 @@
 {
- "version": "2026.12.05-1",
- "code": 32,
- "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.12.05-1/entrainement-echecs.apk",
- "taille": 97271647,
- "sha256": "aaa6ec55a799098ea4cf9e3afebec7a5a4d6da342d4301b18892b5fdcc0da78e",
- "notes": "Mode enfant : 6 nouveaux mondes (Pièce gratuite, Sauve ta pièce, La fourchette, Le clouage, Mats malins, Mes premières ouvertures avec l'Italienne, l'Espagnole et le Londres). Mes erreurs : les fautes de vos parties des 14 derniers jours passent en premier. Tactique : une faute de vos parties est signalée par un bandeau, et après un problème raté : Recommencer, Analyser ou Suivant. Finales : bouton Suivante. Ouvertures : réglage « Finir d'abord les lignes presque sues » et arbre de progression du répertoire. Lecture : les variantes citées dans les commentaires se touchent pour aller à la position. Les fins de variante et les bilans d'exercices s'affichent maintenant en bas de l'écran, sans assombrir ni cacher le commentaire."
+ "version": "2026.12.06-1",
+ "code": 33,
+ "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.12.06-1/entrainement-echecs.apk",
+ "taille": 97295399,
+ "sha256": "bc5dbdf45d5784a2796fe8e5ac54a6f3bd4989adc6d73a13e562365d2650cda5",
+ "notes": "Finales : plusieurs situations pour chaque exercice et chaque partie contre Stockfish (miroir, couleurs inversées, pion décalé, positions nouvelles), bouton « Autre situation ». Leçon Lucena mieux expliquée."
 }
