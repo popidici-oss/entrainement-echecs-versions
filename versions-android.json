@@ -1,8 +1,8 @@
 {
- "version": "2026.12.01-3",
- "code": 28,
- "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.12.01-3/entrainement-echecs.apk",
- "taille": 96430922,
- "sha256": "596d9ec11d061f26e4e5e5d6d9dde4a27652ce5999b818f61bd05f73bddbd134",
- "notes": "Parties célèbres : portraits des joueurs plus grands sur tablette et ordinateur. Progrès : le détail des tuiles n'est plus coupé."
+ "version": "2026.12.04-2",
+ "code": 31,
+ "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.12.04-2/entrainement-echecs.apk",
+ "taille": 97206111,
+ "sha256": "106f96210a615f6a3660396a8a8eb60d9bf6270ca12de2197686214b7d382798",
+ "notes": "Mode enfant : 6 nouveaux mondes (Pièce gratuite, Sauve ta pièce, La fourchette, Le clouage, Mats malins, Mes premières ouvertures avec l'Italienne, l'Espagnole et le Londres). Mes erreurs : les fautes de vos parties des 14 derniers jours passent en premier. Tactique : une faute de vos parties est signalée par un bandeau, et après un problème raté : Recommencer, Analyser ou Suivant. Finales : bouton Suivante. Ouvertures : réglage « Finir d'abord les lignes presque sues » et arbre de progression du répertoire. Lecture : les variantes citées dans les commentaires se touchent pour aller à la position."
 }
