@@ -1,8 +1,8 @@
 {
- "version": "2026.12.06-1",
- "code": 33,
- "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.12.06-1/entrainement-echecs.apk",
- "taille": 97295399,
- "sha256": "bc5dbdf45d5784a2796fe8e5ac54a6f3bd4989adc6d73a13e562365d2650cda5",
- "notes": "Finales : plusieurs situations pour chaque exercice et chaque partie contre Stockfish (miroir, couleurs inversées, pion décalé, positions nouvelles), bouton « Autre situation ». Leçon Lucena mieux expliquée."
+ "version": "2026.12.06-2",
+ "code": 34,
+ "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.12.06-2/entrainement-echecs.apk",
+ "taille": 97301723,
+ "sha256": "e19e2edc9cc6b6a2e7a5cc2027c42b32f954a8dc49c903f9270f71df58a3a319",
+ "notes": "Exercices variés pour toutes les leçons : structures de pions (couleurs inversées, autres ouvertures) et parties célèbres (autres moments de la partie). Synchronisation téléphone-ordinateur renforcée."
 }
