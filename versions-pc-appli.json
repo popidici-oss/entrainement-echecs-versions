@@ -1,10 +1,10 @@
 {
- "version": "2026.12.06-2",
- "code": 34,
- "windows": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.06-2/Installer-Echecs.exe",
- "windows_taille": 90006480,
- "windows_sha256": "7c3ae8e131d46a138f0538d07a0a6b7d55c2f98b9214668476f80c2e66405654",
- "mac": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.06-2/Echecs-Mac-AppleSilicon.zip",
- "mac_intel": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.06-2/Echecs-Mac-Intel.zip",
- "notes": "Exercices variés pour toutes les leçons : structures de pions (couleurs inversées, autres ouvertures) et parties célèbres (autres moments de la partie). Synchronisation téléphone-ordinateur renforcée."
+ "version": "2026.12.06-3",
+ "code": 35,
+ "windows": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.06-3/Installer-Echecs.exe",
+ "windows_taille": 90008312,
+ "windows_sha256": "e41914fafc7a2941f41f4311ac0e5ddc2abb65ae4c95b26d5126d1d4d2a7cd4a",
+ "mac": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.06-3/Echecs-Mac-AppleSilicon.zip",
+ "mac_intel": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.06-3/Echecs-Mac-Intel.zip",
+ "notes": "Version stable 2026.12.06-3 : plusieurs situations par exercice dans toutes les leçons (finales, structures de pions, parties célèbres et de référence), voix du mode enfant aussi sur ordinateur, Bibliothèque entièrement relue, synchronisation renforcée."
 }
