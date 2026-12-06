@@ -1,10 +1,10 @@
 {
- "version": "2026.12.06-1",
- "code": 33,
- "windows": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.06-1/Installer-Echecs.exe",
- "windows_taille": 90000144,
- "windows_sha256": "000276f7bb75c46bfe01f3d0455e151fae742d9867b52f34f5f0ab02e1dab176",
- "mac": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.06-1/Echecs-Mac-AppleSilicon.zip",
- "mac_intel": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.06-1/Echecs-Mac-Intel.zip",
- "notes": "Nouveautés :\n- Finales : chaque exercice et chaque partie contre Stockfish proposent maintenant plusieurs situations (échiquier en miroir, couleurs inversées, pion sur une autre colonne, positions nouvelles). Bouton « Autre situation » à la fin d'une partie.\n- Leçon Lucena mieux expliquée (conditions, pourquoi Td1+, pourquoi la 4e rangée).\n- Ordinateur : une seule taille de texte, bouton « Menu » visible, rubriques de gauche plus lisibles."
+ "version": "2026.12.06-2",
+ "code": 34,
+ "windows": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.06-2/Installer-Echecs.exe",
+ "windows_taille": 90006480,
+ "windows_sha256": "7c3ae8e131d46a138f0538d07a0a6b7d55c2f98b9214668476f80c2e66405654",
+ "mac": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.06-2/Echecs-Mac-AppleSilicon.zip",
+ "mac_intel": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.06-2/Echecs-Mac-Intel.zip",
+ "notes": "Exercices variés pour toutes les leçons : structures de pions (couleurs inversées, autres ouvertures) et parties célèbres (autres moments de la partie). Synchronisation téléphone-ordinateur renforcée."
 }
