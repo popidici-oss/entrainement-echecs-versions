@@ -1,8 +1,8 @@
 {
- "version": "2026.12.06-2",
- "code": 34,
- "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.12.06-2/entrainement-echecs.apk",
- "taille": 97301723,
- "sha256": "e19e2edc9cc6b6a2e7a5cc2027c42b32f954a8dc49c903f9270f71df58a3a319",
- "notes": "Exercices variés pour toutes les leçons : structures de pions (couleurs inversées, autres ouvertures) et parties célèbres (autres moments de la partie). Synchronisation téléphone-ordinateur renforcée."
+ "version": "2026.12.06-3",
+ "code": 35,
+ "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.12.06-3/entrainement-echecs.apk",
+ "taille": 97301751,
+ "sha256": "7ed68fe616f2aebadd6a418a14923d376e4e23864740eac148f73f880413662b",
+ "notes": "Version 2026.12.06-3 : situations variées dans toutes les leçons, Bibliothèque entièrement relue, synchronisation renforcée."
 }
