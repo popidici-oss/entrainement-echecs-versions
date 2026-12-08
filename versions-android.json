@@ -1,8 +1,10 @@
 {
- "version": "2026.12.06-3",
- "code": 35,
- "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.12.06-3/entrainement-echecs.apk",
- "taille": 97301751,
- "sha256": "7ed68fe616f2aebadd6a418a14923d376e4e23864740eac148f73f880413662b",
- "notes": "Version 2026.12.06-3 : situations variées dans toutes les leçons, Bibliothèque entièrement relue, synchronisation renforcée."
+ "version": "2026.12.08-1",
+ "code": 36,
+ "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.12.08-1/entrainement-echecs.apk",
+ "taille": 97416435,
+ "sha256": "a2830601faaafcd6e1251abba0d49bc45455c58692f2b2acd279c94bf3650b33",
+ "notes": "Version 2026.12.08-1 : sécurité renforcée. Les prochaines mises à jour sont vérifiées par une signature, la synchronisation avec le téléphone est mieux protégée et les sauvegardes ne contiennent plus de code secret.",
+ "signe": "eyJ2ZXJzaW9uIjogIjIwMjYuMTIuMDgtMSIsICJjb2RlIjogMzYsICJhcGsiOiAiaHR0cHM6Ly9naXRodWIuY29tL3BvcGlkaWNpLW9zcy9lbnRyYWluZW1lbnQtZWNoZWNzLXZlcnNpb25zL3JlbGVhc2VzL2Rvd25sb2FkL2FuZHJvaWQtMjAyNi4xMi4wOC0xL2VudHJhaW5lbWVudC1lY2hlY3MuYXBrIiwgInRhaWxsZSI6IDk3NDE2NDM1LCAic2hhMjU2IjogImEyODMwNjAxZmFhYWZjZDZlMTI1MWFiYmEwZDQ5YmM0NTQ1NWM1ODY5MmYyYjJhY2QyNzljOTRiZjM2NTBiMzMiLCAibm90ZXMiOiAiVmVyc2lvbiAyMDI2LjEyLjA4LTEgOiBzw6ljdXJpdMOpIHJlbmZvcmPDqWUuIExlcyBwcm9jaGFpbmVzIG1pc2VzIMOgIGpvdXIgc29udCB2w6lyaWZpw6llcyBwYXIgdW5lIHNpZ25hdHVyZSwgbGEgc3luY2hyb25pc2F0aW9uIGF2ZWMgbGUgdMOpbMOpcGhvbmUgZXN0IG1pZXV4IHByb3TDqWfDqWUgZXQgbGVzIHNhdXZlZ2FyZGVzIG5lIGNvbnRpZW5uZW50IHBsdXMgZGUgY29kZSBzZWNyZXQuIn0=",
+ "signature": "dHnlcQvU6xPSjd3MXBVksYZTnVuqNlgDP8QGCFEpAUWzWyEAM3IQH1/jwusZO4vElw0o4to/+0y3+Qr9ABQpGI9IO7xjFtRnDBxKhvFqn2J4Erwa417ObED31Ir3c1ehiG7bs17zHL5XgpfEaOvJWlkL9V0JQ3klcPoEVSBr5j+rxUkHIhDyM2E5sdZZEYqJyzzUwtguCZMkpTDWrtyggp1tv1CGtaaN/FEXc+1j0ub5uaFG4rx67NGlh/UKwmcYTz0jk+sVM/jIT3Xgt4UpXO0f9l2KNP6MgW5ZQn3w+dWOYEjNnfiQqZZ/YJWYb2V0c0G/QXGnZbmrOknkeiByp0c3pNSfNC/0MjO3uLmNDNR3DnngFceUmsedXQPlvFwK3wWMCGgDE+KIBnBIgm3hi3TI0beG9NreH3d18qaOz4WAjpwfWaqC+4IDBKgAAxA3llfhAmkLAV+e9yHsPvx5lMZhHfrMFPJQQ8ucTJUHNvZvudOaQ0VnDoYQzLRe7as8"
 }
