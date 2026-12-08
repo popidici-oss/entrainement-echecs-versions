@@ -1,10 +1,12 @@
 {
- "version": "2026.12.06-3",
- "code": 35,
- "windows": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.06-3/Installer-Echecs.exe",
- "windows_taille": 90008312,
- "windows_sha256": "e41914fafc7a2941f41f4311ac0e5ddc2abb65ae4c95b26d5126d1d4d2a7cd4a",
- "mac": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.06-3/Echecs-Mac-AppleSilicon.zip",
- "mac_intel": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.06-3/Echecs-Mac-Intel.zip",
- "notes": "Version stable 2026.12.06-3 : plusieurs situations par exercice dans toutes les leçons (finales, structures de pions, parties célèbres et de référence), voix du mode enfant aussi sur ordinateur, Bibliothèque entièrement relue, synchronisation renforcée."
+ "version": "2026.12.08-1",
+ "code": 36,
+ "windows": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.08-1/Installer-Echecs.exe",
+ "windows_taille": 90024582,
+ "windows_sha256": "c95e7080da39fd64d12c9952a227db6f6f849556968577658c2ca189ab202b00",
+ "mac": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.08-1/Echecs-Mac-AppleSilicon.zip",
+ "mac_intel": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/appli-pc-2026.12.08-1/Echecs-Mac-Intel.zip",
+ "notes": "Version 2026.12.08-1 : sécurité renforcée. Les prochaines mises à jour sont vérifiées par une signature, la synchronisation avec le téléphone est mieux protégée et les sauvegardes ne contiennent plus de code secret.",
+ "signe": "eyJ2ZXJzaW9uIjogIjIwMjYuMTIuMDgtMSIsICJjb2RlIjogMzYsICJ3aW5kb3dzIjogImh0dHBzOi8vZ2l0aHViLmNvbS9wb3BpZGljaS1vc3MvZW50cmFpbmVtZW50LWVjaGVjcy12ZXJzaW9ucy9yZWxlYXNlcy9kb3dubG9hZC9hcHBsaS1wYy0yMDI2LjEyLjA4LTEvSW5zdGFsbGVyLUVjaGVjcy5leGUiLCAid2luZG93c190YWlsbGUiOiA5MDAyNDU4MiwgIndpbmRvd3Nfc2hhMjU2IjogImM5NWU3MDgwZGEzOWZkNjRkMTJjOTk1MmEyMjdkYjZmNmY4NDk1NTY5Njg1Nzc2NThjMmNhMTg5YWIyMDJiMDAiLCAibWFjIjogImh0dHBzOi8vZ2l0aHViLmNvbS9wb3BpZGljaS1vc3MvZW50cmFpbmVtZW50LWVjaGVjcy12ZXJzaW9ucy9yZWxlYXNlcy9kb3dubG9hZC9hcHBsaS1wYy0yMDI2LjEyLjA4LTEvRWNoZWNzLU1hYy1BcHBsZVNpbGljb24uemlwIiwgIm1hY19pbnRlbCI6ICJodHRwczovL2dpdGh1Yi5jb20vcG9waWRpY2ktb3NzL2VudHJhaW5lbWVudC1lY2hlY3MtdmVyc2lvbnMvcmVsZWFzZXMvZG93bmxvYWQvYXBwbGktcGMtMjAyNi4xMi4wOC0xL0VjaGVjcy1NYWMtSW50ZWwuemlwIiwgIm5vdGVzIjogIlZlcnNpb24gMjAyNi4xMi4wOC0xIDogc8OpY3VyaXTDqSByZW5mb3Jjw6llLiBMZXMgcHJvY2hhaW5lcyBtaXNlcyDDoCBqb3VyIHNvbnQgdsOpcmlmacOpZXMgcGFyIHVuZSBzaWduYXR1cmUsIGxhIHN5bmNocm9uaXNhdGlvbiBhdmVjIGxlIHTDqWzDqXBob25lIGVzdCBtaWV1eCBwcm90w6lnw6llIGV0IGxlcyBzYXV2ZWdhcmRlcyBuZSBjb250aWVubmVudCBwbHVzIGRlIGNvZGUgc2VjcmV0LiJ9",
+ "signature": "M1nhLiDNykGmMddaIf3d2pzvw7eM2Qxr/C9Ig2yGuZMGDkwZtCxPhJHQf4HTznlloXcNVU+NzgEqhy4fh15d8wBC4ENeBq2+DqE+2r/FU0b7Z1RRCpKjnwnjb6HvZ74/fnRJmrS6cHWjfaw+iJh/wiaN4/Zong4YSwZF6T0ViQ55T5YovDeaCJUc8Y4vUvhGXgU8a/qFS/8J3CdOx9eUphR1BSSpbbWXZQWr++m22zjDsfMLgO4Br5Zx+75+0DoGRqsSK2oiZ1xicAg8WWtgCyozQ3eXkPzJuFRuVfAtdZTxnSDH+YfNzcdbQlBdEFGeNADpDBqoI+8w6gQ01VQDVaV9AgWfKLWGhuhJswi650Q71n3LpmVn1/i1WguA3CLMgRrZrJXf+57Ls6TL1TzBCQcroVSiDONeHRydF4eee9S4xIwRzEzJ1mIRf6cqBMOrlyEcZTv8xlxt4HwdrIg2dsMZTkEVfMydoSCvvMCjdxCF4oNFGR/HugR7pWobeOEW"
 }
