@@ -1,10 +1,10 @@
 {
- "version": "2026.12.29-1",
- "code": 39,
- "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.12.29-1/entrainement-echecs.apk",
- "taille": 97531111,
- "sha256": "12fd1bbace8a7047054be290e24a71206c6ba78826ee84bb9bb82c6f9a273bda",
- "notes": "Interface plus aérée. Commentaires plus gros, avec « Lire en grand » sous l'échiquier. Progrès, fiche et Stockfish sont dans le menu ⋮.",
- "signe": "eyJ2ZXJzaW9uIjogIjIwMjYuMTIuMjktMSIsICJjb2RlIjogMzksICJhcGsiOiAiaHR0cHM6Ly9naXRodWIuY29tL3BvcGlkaWNpLW9zcy9lbnRyYWluZW1lbnQtZWNoZWNzLXZlcnNpb25zL3JlbGVhc2VzL2Rvd25sb2FkL2FuZHJvaWQtMjAyNi4xMi4yOS0xL2VudHJhaW5lbWVudC1lY2hlY3MuYXBrIiwgInRhaWxsZSI6IDk3NTMxMTExLCAic2hhMjU2IjogIjEyZmQxYmJhY2U4YTcwNDcwNTRiZTI5MGUyNGE3MTIwNmM2YmE3ODgyNmVlODRiYjliYjgyYzZmOWEyNzNiZGEiLCAibm90ZXMiOiAiSW50ZXJmYWNlIHBsdXMgYcOpcsOpZS4gQ29tbWVudGFpcmVzIHBsdXMgZ3JvcywgYXZlYyDCqyBMaXJlIGVuIGdyYW5kIMK7IHNvdXMgbCfDqWNoaXF1aWVyLiBQcm9ncsOocywgZmljaGUgZXQgU3RvY2tmaXNoIHNvbnQgZGFucyBsZSBtZW51IOKLri4ifQ==",
- "signature": "GEQ+Lc/D2zdJeDRgy3hY4tS/Kr3nzw+olfSxBSgSKdBFG9OWIigy+d5x48UMXMbR7pwTW9KBUODECjNzb8ew5w5C5ybnEN+QhHjf6LOY76kwqyj+7OfNuR2PpjgbPuHvEaT0H2FPA/8fL1M0ySbpYfKRfHvjra6+2AgMyMrUDBzc0lqIpewmIJ3vrhPY1o+DlQT4uwR7F3m1PW9zJzIxnUAzcodMrQ3+qP+VbB8BKERbeoHwrsKuafGNzlJOw6xS1GH/L9kMWsEXX8o+uPCEC3XJe43DI8MWgLw0jTXeD5JoeBBgJoo+V2FwfgTpTxoWA6foBTMIV9yWxhLDLfrqlo1rbVBO0VmffwPAus/wlA2mgCk45/+bJTjahi/cHk4Dh5e67Yv4zFKkSFBtMHCKUNDATtNQGRu2fR9OW8qFxV1B+/OJKiMIPzwFroq8pwZTSnqnCKRcsuCxB4/QGYY7EKfsmQJEQ09NfG+OARpIqc2mMJIIPemgwnxhMvPeCyXO"
+ "version": "2026.12.29-2",
+ "code": 40,
+ "apk": "https://github.com/popidici-oss/entrainement-echecs-versions/releases/download/android-2026.12.29-2/entrainement-echecs.apk",
+ "taille": 97629415,
+ "sha256": "131470055e06b347141b4bb0241275fd0b142bb8906e0293c485400da2410763",
+ "notes": "Mode enfant : trois nouveaux mondes (le pion devient dame, attrape le pion, finis la partie) et 55 exercices de plus.",
+ "signe": "eyJ2ZXJzaW9uIjogIjIwMjYuMTIuMjktMiIsICJjb2RlIjogNDAsICJhcGsiOiAiaHR0cHM6Ly9naXRodWIuY29tL3BvcGlkaWNpLW9zcy9lbnRyYWluZW1lbnQtZWNoZWNzLXZlcnNpb25zL3JlbGVhc2VzL2Rvd25sb2FkL2FuZHJvaWQtMjAyNi4xMi4yOS0yL2VudHJhaW5lbWVudC1lY2hlY3MuYXBrIiwgInRhaWxsZSI6IDk3NjI5NDE1LCAic2hhMjU2IjogIjEzMTQ3MDA1NWUwNmIzNDcxNDFiNGJiMDI0MTI3NWZkMGIxNDJiYjg5MDZlMDI5M2M0ODU0MDBkYTI0MTA3NjMiLCAibm90ZXMiOiAiTW9kZSBlbmZhbnQgOiB0cm9pcyBub3V2ZWF1eCBtb25kZXMgKGxlIHBpb24gZGV2aWVudCBkYW1lLCBhdHRyYXBlIGxlIHBpb24sIGZpbmlzIGxhIHBhcnRpZSkgZXQgNTUgZXhlcmNpY2VzIGRlIHBsdXMuIn0=",
+ "signature": "U+RYoPydBrqSVaPABOQ6HZhvipBLHt5XsXLdSvdcwRQMZqfrM1eDvLWImzLwVr/GQOiBEWccaJ3l+FhsnTlKFTkjYE6oV8dgPfqivQjBteETOKnk3YIEDq9XFWt4FMql+NNsmzxjAAgscBnTO91X8GOrWJ4E8REquH/kYig9HoMSLZaQx0cMaPnsvd3XIfUk/FRoiIzu5k3oNQQzj3mIF6gSVWTe32hww5wGGrRuBfM31cCRVNMMWuQ1CQOsCE87T3uMrb1DEBb35RMNVs4S49US2Moja6+gNRNcf0dUurpJCbLlZdZbDO6zweiGpNsTpl9ZrCZGYLHPpEWHNbl+1MdKtOvTnQFMq0MeNSEVsTlpAa3YjVuPIT69b6mvsSDnCfGTBf/1ZaikcWzDfvux8IJewQjGPIKxlG+JJyGPaj5g+Mv35wNDRaN//3gB9SLJRowVt5nkgyhEgiv3zx9ZXOu7zr16vnPFb8kilPwhTmTN9CVjxPpP5lb2GAdvdY2m"
 }
